@@ -1,0 +1,22 @@
+# Visual Studio / C++ build & IDE artifacts
+.vs/
+**/.vs/
+Build/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.sln.docstates
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.tlog
+*.log
+*.idb
+ipch/
+
+# Archives
+*.zip
